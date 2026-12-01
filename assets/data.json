@@ -1,0 +1,1380 @@
+{
+  "title": "3A — Architectural Exploration",
+  "subtitle": "Housing and Public Ground",
+  "author": "Zian Xu",
+  "portfolioUrl": "",
+  "projectMarkdown": "# Beverly Boulevard — Housing and Public Ground\n\n**Project type:** Architectural design / housing proposal  \n**Location:** 3595 Beverly Blvd, Los Angeles, CA 90004  \n**Presentation:** SCI-Arc 3A — Interactive Model Viewer  \n**Author:** Zian Xu\n\n## Project statement\n\nThis project explores how a residential building can negotiate the uneven relationship between the scale of the city and the smaller spaces of everyday life. Located along Beverly Boulevard in Los Angeles, the proposal is organized as a series of connected building volumes rather than one continuous block. Their shifting edges create setbacks, terraces, bridges, and openings that make circulation visible from the street.\n\nThe exterior is wrapped with a layered, light-colored metal facade. Its closely spaced vertical elements give the building a changing depth and texture, while openings reveal windows, balconies, and shared spaces behind the outer surface. A continuous circulation system connects the different volumes and gives the building a recognizable horizontal movement against the vertical facade pattern.\n\nAt ground level, the project makes room for landscaped edges and pedestrian spaces instead of treating the site only as a building footprint. Curving paving, planted pockets, steps, and seating create a sequence of smaller outdoor places along the site. The drawings and model show how this public-facing landscape connects with the building's entrances, circulation, and residential units. The project is an investigation of how facade, movement, and landscape can work together to make a dense urban building feel more open and connected.\n\n## Key design ideas\n\n- **Fragmented massing:** Connected volumes break down the perceived length of the building and respond to the curving street edge.\n- **Visible circulation:** Bridges, open corridors, and terraces link the volumes and make movement part of the architectural expression.\n- **Layered facade:** A pale, vertically articulated metal skin adds depth while leaving openings for light and views.\n- **Shared outdoor space:** Planted courtyards, walkways, and stepped edges create transitions between the street and the building.\n- **Unit variation:** The unit plans explore different layouts within the larger connected building system.\n\n## Site and context\n\nThe site is located at 3595 Beverly Boulevard, Los Angeles. The building faces a prominent street edge, while the surrounding area includes smaller buildings and residential blocks. The proposal uses its massing and landscape to mediate between the scale of Beverly Boulevard and the more intimate spaces inside the development.\n\n## What to look for in the model\n\nBegin with the overall massing and how the building follows the site. Then look at the relationship between the vertical facade elements and the horizontal circulation routes. Finally, move toward the ground-level landscape and the courtyards, where the building meets its public-facing outdoor spaces.\n\n## Website introduction (short)\n\nA housing proposal on Beverly Boulevard that uses connected volumes, a layered metal facade, and landscaped public edges to explore the relationship between circulation, residential life, and the city.\n",
+  "projectIntro": "A housing proposal on Beverly Boulevard that uses connected volumes, a layered metal facade, and landscaped public edges to explore the relationship between circulation, residential life, and the city.",
+  "coordinateSystem": {
+    "rhino": "Right-handed XYZ, Z-up, inches",
+    "viewer": "Right-handed XYZ, Y-up, meters",
+    "originRhinoInches": [
+      -3982.6992361921807,
+      1320.2283312027116,
+      154.6338872711447
+    ],
+    "metersPerInch": 0.0254,
+    "north": "Geographic north not verified; no compass labels assumed",
+    "formula": "Rhino Z-up inches to centered glTF Y-up meters: [(x-ox)*s,(z-oz)*s,-(y-oy)*s]",
+    "principalPlanAxis": {
+      "degreesFromRhinoPositiveX": 13.870605797648267,
+      "method": "PCA of sampled exported building-layer mesh vertices (not geographic north; axis has 180-degree ambiguity)"
+    },
+    "frontBack": "Front is the user-identified entrance facade, approximately viewer -Z. Backyard is approximately +Z. These are project labels, not geographic directions."
+  },
+  "nativeBounds": {
+    "min": [
+      -5838.922317882232,
+      340.39674448240567,
+      -407.99999999035066
+    ],
+    "max": [
+      -2126.4761545021292,
+      2300.0599179230176,
+      717.26777453264
+    ]
+  },
+  "viewerBounds": {
+    "min": [
+      -46.232154846191406,
+      -14.290833622454564,
+      -24.44803497913312
+    ],
+    "max": [
+      45.3585090637207,
+      10.709434379906869,
+      20.61059083064584
+    ]
+  },
+  "callouts": [
+    {
+      "id": "01",
+      "title": "Urban Edge",
+      "description": "The building follows the changing geometry of Beverly Boulevard while breaking its long street frontage into connected volumes. The resulting shifts create a more varied relationship between the building and the sidewalk.",
+      "locationNote": "Street-facing edge of the overall site / building footprint.",
+      "relatedNote": "Overall site plan; aerial / street-view render.",
+      "position": [
+        -2.789097824726446,
+        -11.242656523734547,
+        -3.1563912989057727
+      ],
+      "rhinoPosition": [
+        -4092.5062371656627,
+        1444.49570517538,
+        -287.9903853168296
+      ],
+      "camera": [
+        -13.300504618201174,
+        4.174073440028387,
+        -45.202018472804696
+      ],
+      "target": [
+        -2.789097824726446,
+        -11.242656523734547,
+        -3.1563912989057727
+      ],
+      "layerIndex": 5,
+      "layer": "Landscape | Terrace stone",
+      "geometryStatus": "Real model surface intersection",
+      "semanticStatus": "Reference-aligned placement; editable on the model",
+      "related": [
+        6,
+        1
+      ],
+      "kind": "callout",
+      "side": "front"
+    },
+    {
+      "id": "02",
+      "title": "Layered Metal Facade",
+      "description": "A field of light-colored metal elements sits in front of the primary enclosure, giving the facade depth and a changing pattern of light and shadow. Openings interrupt this surface to reveal glazing, terraces, and spaces behind it.",
+      "locationNote": "Street facade, on a visible area with closely spaced vertical hanging elements.",
+      "relatedNote": "Street elevation; exterior render.",
+      "position": [
+        -17.395653195586444,
+        6.132118403911249,
+        2.0943680943426286
+      ],
+      "rhinoPosition": [
+        -4667.567472238891,
+        1237.7728944175688,
+        396.0558716770994
+      ],
+      "camera": [
+        -36.946627967800254,
+        25.051882771721658,
+        -34.99743560570397
+      ],
+      "target": [
+        -17.395653195586444,
+        6.132118403911249,
+        2.0943680943426286
+      ],
+      "layerIndex": 2,
+      "layer": "Buzz Court | Vertical Fins",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "related": [
+        2,
+        0
+      ],
+      "kind": "callout",
+      "side": "front",
+      "referenceView": {
+        "camera": [
+          -85.2644038421133,
+          71.80970149787022,
+          -126.66516464906414
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          653,
+          425
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "title": "Connected Volumes",
+      "description": "Rather than forming one continuous mass, the project brings several volumes together through bridges and shared circulation. Their offsets open up views across the building and make its organization legible from outside.",
+      "locationNote": "Upper-level connection between two major building volumes.",
+      "relatedNote": "Massing / axonometric diagram; longitudinal section.",
+      "position": [
+        6.050246641182064,
+        6.743592817295057,
+        -8.136964609385867
+      ],
+      "rhinoPosition": [
+        -3744.5005495314695,
+        1640.581268580108,
+        420.1296674796115
+      ],
+      "camera": [
+        -19.694400359103966,
+        25.087900010039437,
+        -41.55401930379139
+      ],
+      "target": [
+        6.050246641182064,
+        6.743592817295057,
+        -8.136964609385867
+      ],
+      "layerIndex": 0,
+      "layer": "图层 02",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "related": [
+        3,
+        4
+      ],
+      "kind": "callout",
+      "side": "front",
+      "referenceView": {
+        "camera": [
+          -85.2644038421133,
+          71.80970149787022,
+          -126.66516464906414
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          480,
+          408
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "title": "Circulation Spine",
+      "description": "Circulation is treated as a visible spatial system, moving across and between the building volumes. The route connects interior units with open-air passages, terraces, and shared outdoor spaces.",
+      "locationNote": "Open corridor or walkway linking the central and end volumes.",
+      "relatedNote": "Circulation diagram; floor plans.",
+      "position": [
+        26.35546090990448,
+        -0.11554210348552088,
+        -6.312006612952273
+      ],
+      "rhinoPosition": [
+        -2945.082664936099,
+        1568.7325285630372,
+        150.08498555911632
+      ],
+      "camera": [
+        -2.2949624089409077,
+        18.346124026177712,
+        -37.20407885435114
+      ],
+      "target": [
+        26.35546090990448,
+        -0.11554210348552088,
+        -6.312006612952273
+      ],
+      "layerIndex": 1,
+      "layer": "默认值",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "related": [
+        5,
+        7
+      ],
+      "kind": "callout",
+      "side": "front",
+      "referenceView": {
+        "camera": [
+          -85.2644038421133,
+          71.80970149787022,
+          -126.66516464906414
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          387,
+          415
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "title": "Residential Unit Organization",
+      "description": "The unit plans show several spatial configurations organized within the larger building. Their placement works with the circulation routes and the irregular building outline rather than relying on a single repeated floor plate.",
+      "locationNote": "One of the building volumes containing the residential units.",
+      "relatedNote": "Unit Plan 1; Unit Plan 2; floor plans.",
+      "position": [
+        -4.750882902754169,
+        0.3602180009637076,
+        0.0500484565088859
+      ],
+      "rhinoPosition": [
+        -4169.74187015888,
+        1318.2579195291335,
+        168.81569833270797
+      ],
+      "camera": [
+        -27.02623769557917,
+        20.12786169718728,
+        -35.00774427995587
+      ],
+      "target": [
+        -4.750882902754169,
+        0.3602180009637076,
+        0.0500484565088859
+      ],
+      "layerIndex": 0,
+      "layer": "图层 02",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "related": [
+        11,
+        12
+      ],
+      "kind": "callout",
+      "side": "front",
+      "referenceView": {
+        "camera": [
+          -85.2644038421133,
+          71.80970149787022,
+          -126.66516464906414
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          571,
+          445
+        ]
+      }
+    },
+    {
+      "title": "Courtyard Walkway",
+      "description": "The planted walkway offers a quieter route along the garden-facing side of the building.",
+      "id": "06",
+      "kind": "callout",
+      "side": "back",
+      "related": [
+        14
+      ],
+      "position": [
+        34.289411662381525,
+        -11.242656523734547,
+        12.101118559598133
+      ],
+      "target": [
+        34.289411662381525,
+        -11.242656523734547,
+        12.101118559598133
+      ],
+      "camera": [
+        43.32418695961478,
+        9.3324728667745,
+        37.61654302975569
+      ],
+      "rhinoPosition": [
+        -2632.722399090546,
+        843.8063406673521,
+        -287.9903853168296
+      ],
+      "layerIndex": 5,
+      "layer": "Landscape | Terrace stone",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "referenceView": {
+        "camera": [
+          64.93882540039421,
+          58.556052647922655,
+          98.65919837441726
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          753,
+          676
+        ]
+      }
+    },
+    {
+      "id": "07",
+      "title": "Ground and Section",
+      "description": "In section, the project is organized through overlapping rooms, open passages, and changing floor-to-floor relationships. The vertical composition is best understood together with the longitudinal and cross sections.",
+      "locationNote": "A multi-level void or bridge where several floors are visible at once.",
+      "relatedNote": "Longitudinal section; cross section.",
+      "position": [
+        5.6254441338632875,
+        -11.242656523734539,
+        -8.38754399086393
+      ],
+      "rhinoPosition": [
+        -3761.2250576936262,
+        1650.4465985595593,
+        -287.99038531682925
+      ],
+      "camera": [
+        -18.863323741250046,
+        11.134429172453007,
+        -40.25549472046524
+      ],
+      "target": [
+        5.6254441338632875,
+        -11.242656523734539,
+        -8.38754399086393
+      ],
+      "layerIndex": 5,
+      "layer": "Landscape | Terrace stone",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "related": [
+        9,
+        10
+      ],
+      "kind": "callout",
+      "side": "front",
+      "referenceView": {
+        "camera": [
+          -85.2644038421133,
+          71.80970149787022,
+          -126.66516464906414
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          484,
+          516
+        ]
+      }
+    },
+    {
+      "title": "Stepped Garden",
+      "description": "Curved seating steps connect the planted pockets and the shared outdoor ground.",
+      "id": "08",
+      "kind": "callout",
+      "side": "back",
+      "related": [
+        15
+      ],
+      "position": [
+        13.03742292542247,
+        -11.242656523734528,
+        12.559600855075178
+      ],
+      "target": [
+        13.03742292542247,
+        -11.242656523734528,
+        12.559600855075178
+      ],
+      "camera": [
+        27.455924735791182,
+        8.147817848094792,
+        36.47855378324125
+      ],
+      "rhinoPosition": [
+        -3469.414869049564,
+        825.7558565934526,
+        -287.9903853168289
+      ],
+      "layerIndex": 5,
+      "layer": "Landscape | Terrace stone",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "referenceView": {
+        "camera": [
+          64.93882540039421,
+          58.556052647922655,
+          98.65919837441726
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          571,
+          612
+        ]
+      }
+    },
+    {
+      "title": "Living Toward the Courtyard",
+      "description": "From inside the residential space, glazing frames the balcony and the planted courtyard beyond.",
+      "id": "09",
+      "kind": "callout",
+      "side": "back",
+      "related": [
+        16
+      ],
+      "position": [
+        -8.368186997934377,
+        -7.584980313646288,
+        7.67084283607103
+      ],
+      "target": [
+        -8.368186997934377,
+        -7.584980313646288,
+        7.67084283607103
+      ],
+      "camera": [
+        10.195210588840062,
+        9.163789708436234,
+        30.711653863088436
+      ],
+      "rhinoPosition": [
+        -4312.155417213219,
+        1018.2266447432223,
+        -143.9873849196541
+      ],
+      "layerIndex": 1,
+      "layer": "默认值",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "referenceView": {
+        "camera": [
+          64.93882540039421,
+          58.556052647922655,
+          98.65919837441726
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          442,
+          512
+        ]
+      }
+    },
+    {
+      "title": "Balcony Threshold",
+      "description": "The covered balcony creates an intermediate outdoor room between the dwelling and the landscape.",
+      "id": "10",
+      "kind": "callout",
+      "side": "back",
+      "related": [
+        13
+      ],
+      "position": [
+        -0.6836125402281485,
+        -7.282730842536975,
+        7.839450476016349
+      ],
+      "target": [
+        -0.6836125402281485,
+        -7.282730842536975,
+        7.839450476016349
+      ],
+      "camera": [
+        16.484626698363506,
+        9.942109038675905,
+        31.5998472006727
+      ],
+      "rhinoPosition": [
+        -4009.613115728722,
+        1011.5885486823829,
+        -132.08779944290947
+      ],
+      "layerIndex": 1,
+      "layer": "默认值",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Aligned to the supplied front/backyard reference",
+      "referenceView": {
+        "camera": [
+          64.93882540039421,
+          58.556052647922655,
+          98.65919837441726
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          493,
+          528
+        ]
+      }
+    },
+    {
+      "title": "Entry Stair 1",
+      "description": "Main entrance stair / approach, corresponding to E1 in the supplied front-side reference. Select this marker to focus on the entry.",
+      "id": "E1",
+      "kind": "entrance",
+      "side": "front",
+      "related": [],
+      "position": [
+        42.12855416838996,
+        -9.416935615319503,
+        -9.384644006303231
+      ],
+      "target": [
+        42.12855416838996,
+        -9.416935615319503,
+        -9.384644006303231
+      ],
+      "camera": [
+        20.81455594030051,
+        4.17301807239887,
+        -29.006739671615577
+      ],
+      "rhinoPosition": [
+        -2324.0947413736785,
+        1689.7025046792169,
+        -216.11160939497748
+      ],
+      "layerIndex": 1,
+      "layer": "默认值",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Main-entry approach aligned to the supplied arrow reference",
+      "referenceView": {
+        "camera": [
+          -85.2644038421133,
+          71.80970149787022,
+          -126.66516464906414
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          308,
+          450
+        ]
+      },
+      "icon": "stairs"
+    },
+    {
+      "title": "Entry Stair 2",
+      "description": "Main entrance stair / approach, corresponding to E2 in the supplied front-side reference. Select this marker to focus on the entry.",
+      "id": "E2",
+      "kind": "entrance",
+      "side": "front",
+      "related": [],
+      "position": [
+        29.455344001303878,
+        -10.627025291813665,
+        0.3643514025458809
+      ],
+      "target": [
+        29.455344001303878,
+        -10.627025291813665,
+        0.3643514025458809
+      ],
+      "camera": [
+        10.13223170000354,
+        3.258414307329259,
+        -21.032187993578184
+      ],
+      "rhinoPosition": [
+        -2823.0400235424217,
+        1305.8837877953936,
+        -263.75293524120434
+      ],
+      "layerIndex": 0,
+      "layer": "图层 02",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Main-entry approach aligned to the supplied arrow reference",
+      "referenceView": {
+        "camera": [
+          -85.2644038421133,
+          71.80970149787022,
+          -126.66516464906414
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          403,
+          454
+        ]
+      },
+      "icon": "stairs"
+    },
+    {
+      "title": "Entry Stair 3",
+      "description": "Main entrance stair / approach, corresponding to E3 in the supplied front-side reference. Select this marker to focus on the entry.",
+      "id": "E3",
+      "kind": "entrance",
+      "side": "front",
+      "related": [],
+      "position": [
+        -11.708192765525279,
+        -11.242656523734528,
+        5.330167039982239
+      ],
+      "target": [
+        -11.708192765525279,
+        -11.242656523734528,
+        5.330167039982239
+      ],
+      "camera": [
+        -25.359201083956002,
+        4.170704409684598,
+        -19.166328150682983
+      ],
+      "rhinoPosition": [
+        -4443.651707275853,
+        1110.3792351404188,
+        -287.9903853168289
+      ],
+      "layerIndex": 5,
+      "layer": "Landscape | Terrace stone",
+      "geometryStatus": "Verified first surface hit; placed by screen-space reference on the actual model",
+      "semanticStatus": "Main-entry approach aligned to the supplied arrow reference",
+      "referenceView": {
+        "camera": [
+          -85.2644038421133,
+          71.80970149787022,
+          -126.66516464906414
+        ],
+        "lookAt": [
+          -0.43682289123535156,
+          -1.7906996212738475,
+          -1.9187220742436395
+        ],
+        "canvas": {
+          "width": 1080,
+          "height": 759,
+          "top": 76
+        },
+        "screenPixel": [
+          626,
+          511
+        ]
+      },
+      "icon": "stairs"
+    }
+  ],
+  "tour": [
+    {
+      "id": "01",
+      "title": "The Site",
+      "intent": "Wide elevated axonometric view showing the full building and its immediate landscape.",
+      "description": "The project sits along Beverly Boulevard in Los Angeles. From above, the building reads as several connected volumes that follow the site, with landscape and pedestrian space forming an important part of its street edge.",
+      "camera": [
+        -85.2644038421133,
+        71.80970149787022,
+        -126.66516464906414
+      ],
+      "target": [
+        -0.43682289123535156,
+        -1.7906996212738475,
+        -1.9187220742436395
+      ],
+      "related": [
+        1,
+        6,
+        3
+      ],
+      "status": "Revision 2: front-focused tour; courtyard stop faces backyard"
+    },
+    {
+      "id": "02",
+      "title": "Street Approach",
+      "intent": "Lower street-facing view showing the long elevation and main ground-level approaches.",
+      "description": "At street level, the massing alternates between projecting volumes, recessed spaces, and openings. This breaks down the length of the building and creates different moments of entry and visibility along the boulevard.",
+      "camera": [
+        10.13223170000354,
+        3.258414307329259,
+        -21.032187993578184
+      ],
+      "target": [
+        29.455344001303878,
+        -10.627025291813665,
+        0.3643514025458809
+      ],
+      "related": [
+        0,
+        6
+      ],
+      "status": "Revision 2: front-focused tour; courtyard stop faces backyard"
+    },
+    {
+      "id": "03",
+      "title": "Behind the Skin",
+      "intent": "Close-up of the facade at an area where vertical metal elements, windows, and a terrace can be read together.",
+      "description": "The facade is not just a flat surface. The vertical metal elements create a second layer in front of the enclosure, while windows and open terraces reveal the different spaces behind it. Light and shadow make the depth of the facade more apparent.",
+      "camera": [
+        -36.946627967800254,
+        25.051882771721658,
+        -34.99743560570397
+      ],
+      "target": [
+        -17.395653195586444,
+        6.132118403911249,
+        2.0943680943426286
+      ],
+      "related": [
+        2,
+        0
+      ],
+      "status": "Revision 2: front-focused tour; courtyard stop faces backyard"
+    },
+    {
+      "id": "04",
+      "title": "Moving Through the Building",
+      "intent": "Oblique elevated view aligned with a bridge or shared circulation route, keeping adjacent volumes in frame.",
+      "description": "Movement connects the separated building volumes. Bridges and corridors become visible architectural elements, allowing the circulation route to shape both the interior organization and the exterior appearance.",
+      "camera": [
+        -2.2949624089409077,
+        18.346124026177712,
+        -37.20407885435114
+      ],
+      "target": [
+        26.35546090990448,
+        -0.11554210348552088,
+        -6.312006612952273
+      ],
+      "related": [
+        5,
+        7
+      ],
+      "status": "Revision 2: front-focused tour; courtyard stop faces backyard"
+    },
+    {
+      "id": "05",
+      "title": "Living Within the System",
+      "intent": "Mid-range view of one residential volume; use a drawing overlay instead of moving the camera inside if the GLB has no modeled interiors.",
+      "description": "The residential units sit within an irregular larger framework. Different unit configurations respond to the building outline and the circulation system, while the plans explain how the internal spaces are arranged.",
+      "camera": [
+        -27.02623769557917,
+        20.12786169718728,
+        -35.00774427995587
+      ],
+      "target": [
+        -4.750882902754169,
+        0.3602180009637076,
+        0.0500484565088859
+      ],
+      "related": [
+        11,
+        12
+      ],
+      "status": "Revision 2: front-focused tour; courtyard stop faces backyard"
+    },
+    {
+      "id": "06",
+      "title": "Courtyard and Ground",
+      "intent": "Garden-facing, eye-level or slightly elevated view of the planted walkway, seating steps, and adjacent facade.",
+      "description": "The courtyard creates a quieter spatial experience away from the boulevard. Curved paths, planting, and changes in level make a sequence of outdoor spaces where movement and gathering can overlap.",
+      "camera": [
+        43.32418695961478,
+        9.3324728667745,
+        37.61654302975569
+      ],
+      "target": [
+        34.289411662381525,
+        -11.242656523734547,
+        12.101118559598133
+      ],
+      "related": [
+        14
+      ],
+      "status": "Revision 2: front-focused tour; courtyard stop faces backyard"
+    },
+    {
+      "id": "07",
+      "title": "Reading the Whole",
+      "intent": "Return to a clean overall axonometric view showing the full project and the relationship between the volumes, facade, and landscape.",
+      "description": "Seen as a whole, the project brings several systems together: a fragmented mass, a layered facade, connected circulation, and a landscaped ground. The goal is to make the building feel both urban in scale and varied in the spaces people move through.",
+      "camera": [
+        -85.2644038421133,
+        71.80970149787022,
+        -126.66516464906414
+      ],
+      "target": [
+        -0.43682289123535156,
+        -1.7906996212738475,
+        -1.9187220742436395
+      ],
+      "related": [
+        1,
+        6,
+        3
+      ],
+      "status": "Revision 2: front-focused tour; courtyard stop faces backyard"
+    }
+  ],
+  "images": [
+    {
+      "id": 0,
+      "title": "Street approach",
+      "src": "assets/images/00.png",
+      "thumb": "assets/images/00-thumb.webp",
+      "category": "Renders",
+      "source": "image (1).png"
+    },
+    {
+      "id": 1,
+      "title": "Aerial context",
+      "src": "assets/images/01.png",
+      "thumb": "assets/images/01-thumb.webp",
+      "category": "Renders",
+      "source": "image (2).png"
+    },
+    {
+      "id": 2,
+      "title": "Street elevation",
+      "src": "assets/images/02.png",
+      "thumb": "assets/images/02-thumb.webp",
+      "category": "Renders",
+      "source": "image.png"
+    },
+    {
+      "id": 3,
+      "title": "Program organization",
+      "src": "assets/images/03.jpg",
+      "thumb": "assets/images/03-thumb.webp",
+      "category": "Diagrams",
+      "source": "P5-画图 ac [转换]-01.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Massing evolution",
+      "src": "assets/images/04.jpg",
+      "thumb": "assets/images/04-thumb.webp",
+      "category": "Diagrams",
+      "source": "P5-画图-circulation dg1 [转换]-01.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Circulation diagram",
+      "src": "assets/images/05.jpg",
+      "thumb": "assets/images/05-thumb.webp",
+      "category": "Diagrams",
+      "source": "P5-画图-circulation dg1 [转换]-02.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Site and ground plan",
+      "src": "assets/images/06.jpg",
+      "thumb": "assets/images/06-thumb.webp",
+      "category": "Drawings",
+      "source": "P5-画图-GP1 [转换] [已恢复]-01-01.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Third floor plan",
+      "src": "assets/images/07.jpg",
+      "thumb": "assets/images/07-thumb.webp",
+      "category": "Drawings",
+      "source": "P5-画图-Plan1-01.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Fourth floor plan",
+      "src": "assets/images/08.jpg",
+      "thumb": "assets/images/08-thumb.webp",
+      "category": "Drawings",
+      "source": "P5-画图-Plan1-02.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Cross section",
+      "src": "assets/images/09.jpg",
+      "thumb": "assets/images/09-thumb.webp",
+      "category": "Drawings",
+      "source": "P5-画图-SECT 1-01.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Longitudinal section",
+      "src": "assets/images/10.jpg",
+      "thumb": "assets/images/10-thumb.webp",
+      "category": "Drawings",
+      "source": "P5-画图-SECT 1-02-02.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Unit plans 01",
+      "src": "assets/images/11.jpg",
+      "thumb": "assets/images/11-thumb.webp",
+      "category": "Drawings",
+      "source": "P5-画图-UNIT Plan1 [转换]-01.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Unit plans 02",
+      "src": "assets/images/12.jpg",
+      "thumb": "assets/images/12-thumb.webp",
+      "category": "Drawings",
+      "source": "P5-画图-UNIT Plan1 [转换]-02.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Terrace threshold",
+      "src": "assets/images/13.png",
+      "thumb": "assets/images/13-thumb.webp",
+      "category": "Renders",
+      "source": "图片(10).png"
+    },
+    {
+      "id": 14,
+      "title": "Courtyard walkway",
+      "src": "assets/images/14.png",
+      "thumb": "assets/images/14-thumb.webp",
+      "category": "Renders",
+      "source": "图片(11).png"
+    },
+    {
+      "id": 15,
+      "title": "Stepped landscape",
+      "src": "assets/images/15.png",
+      "thumb": "assets/images/15-thumb.webp",
+      "category": "Renders",
+      "source": "图片(8).png"
+    },
+    {
+      "id": 16,
+      "title": "Living toward the courtyard",
+      "src": "assets/images/16.png",
+      "thumb": "assets/images/16-thumb.webp",
+      "category": "Renders",
+      "source": "图片(9).png"
+    }
+  ],
+  "layers": [
+    {
+      "index": 0,
+      "name": "图层 02"
+    },
+    {
+      "index": 1,
+      "name": "默认值"
+    },
+    {
+      "index": 2,
+      "name": "Buzz Court | Vertical Fins"
+    },
+    {
+      "index": 3,
+      "name": "Window screens"
+    },
+    {
+      "index": 4,
+      "name": "图层 03"
+    },
+    {
+      "index": 5,
+      "name": "Landscape | Terrace stone"
+    },
+    {
+      "index": 6,
+      "name": "Landscape | Path paving"
+    },
+    {
+      "index": 7,
+      "name": "Landscape | Planter stone"
+    },
+    {
+      "index": 8,
+      "name": "Landscape | Planting ground"
+    },
+    {
+      "index": 9,
+      "name": "Landscape | Shrubs"
+    },
+    {
+      "index": 10,
+      "name": "Landscape | Tree trunks"
+    },
+    {
+      "index": 11,
+      "name": "Landscape | Tree crowns"
+    },
+    {
+      "index": 12,
+      "name": "Landscape | Seat base"
+    },
+    {
+      "index": 13,
+      "name": "Landscape | Existing ground"
+    },
+    {
+      "index": 14,
+      "name": "图层 01"
+    },
+    {
+      "index": 16,
+      "name": "家具"
+    },
+    {
+      "index": 17,
+      "name": "Panel"
+    },
+    {
+      "index": 18,
+      "name": "Wood"
+    },
+    {
+      "index": 19,
+      "name": "Fabric"
+    },
+    {
+      "index": 20,
+      "name": "Ceramic"
+    },
+    {
+      "index": 21,
+      "name": "Metal"
+    },
+    {
+      "index": 22,
+      "name": "Glass"
+    },
+    {
+      "index": 23,
+      "name": "Dark"
+    }
+  ],
+  "conversion": {
+    "origin": [
+      -3982.6992361921807,
+      1320.2283312027116,
+      154.6338872711447
+    ],
+    "scale": 0.0254,
+    "conversion": "Rhino Z-up inches to centered glTF Y-up meters: [(x-ox)*s,(z-oz)*s,-(y-oy)*s]",
+    "missing": [],
+    "excluded": [
+      {
+        "id": "7278ce8d-6f6e-4df9-9348-6bb849806999",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "b72577ec-4546-4e69-9c77-11d0e973da98",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "d5e1bcaa-cedf-48cd-b65d-64e3078f2879",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "cda4d143-662b-4677-b383-97f9c9c23a0d",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "fbd4cbf8-6b44-49b0-83b5-7fbc3a076826",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "95adc8fd-edb1-49bf-9da8-4aac1186b359",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "1ed295ba-ae9f-4499-b6b7-0a61d968c7ef",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "46136f25-09cf-426c-b5c1-16e9962b3e0a",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "c1f93610-a432-4fad-9f19-8a536b480e36",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "767d1ae0-32c4-40f9-834e-7095524bc886",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "41fc26eb-ff58-42a7-8728-13c31e3f2357",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "25de73cb-f089-4eb0-a413-9f6d20e22fdf",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "c71ebbc8-6e40-4041-9227-e00a1b3bc67f",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "af2943af-c3e4-44d0-af77-9a7a86772170",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "3d3e1dc4-424a-414b-a907-0fa87bb33b38",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "2b3d9842-f6dd-4e4c-9a13-4d2cfb2bf9d4",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "e6c7cba5-5ff4-453a-b07c-92e87ec3407d",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "f3604eed-c6a9-4846-9ac0-e4e41f1bed5f",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "4cda0abb-aca4-40d8-9c28-989bb0984a24",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "1c14e02c-753e-436f-9d2f-f5b42d0d2888",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "bcfb0311-d253-478a-86f3-295b27bb9f26",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "b747a490-8f1a-48cc-b50e-bb80508c3550",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "1ab1c002-0533-4720-9087-4f036a7e4d5b",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "4436962e-2aca-40db-a94c-e0c2f4136dd9",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "cabcb1e2-1a2f-45f3-9cef-06a73ba9b759",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "fabea35c-438d-4b1a-a6be-6473fcc9f705",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "4fca54a6-4df6-4144-8cc1-3c92b2202292",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "fe0b05e7-7448-4f14-81a3-0a69f31d9729",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "b09afb81-837c-4153-870e-f6852d346a5f",
+        "type": "PolyCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "f668144e-1dd8-477c-aef8-ca70b217210e",
+        "type": "PolyCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "021c2d8f-f8c6-4065-8ac9-0880a6fd87ed",
+        "type": "PolyCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "e773e902-7ed6-47b6-b1b1-acaa78ce4814",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "e4317436-b369-43c9-96e5-ed143948ab85",
+        "type": "NurbsCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "c2f5e2c1-57ef-4c93-a6e4-cc15d4370fbc",
+        "type": "PolyCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "c6e47080-9a72-4414-b74d-97ce7687e198",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "2e9b3d72-42dd-488c-b17c-f788e17c0250",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "ba03efa5-1801-40e1-8f4e-b4e6e7629e04",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      },
+      {
+        "id": "bdbe73b7-b30e-46fc-8ca0-bb72bf995038",
+        "type": "PolylineCurve",
+        "reason": "non-surface drawing geometry"
+      }
+    ],
+    "meshInstances": 8380,
+    "triangles": 10482470,
+    "materialNote": "White study massing, gray facade fins and pale-blue translucent glazing. Layer 14 contains named window geometry (e.g. Medium window 04); layer 22 is Glass. These presentation materials are not renderer-matched textures.",
+    "viewerBounds": {
+      "min": [
+        -46.232154846191406,
+        -14.290833622454564,
+        -24.44803497913312
+      ],
+      "max": [
+        45.3585090637207,
+        10.709434379906869,
+        20.61059083064584
+      ]
+    },
+    "drawCalls": 22,
+    "glbBytes": 2857228,
+    "simplification": "Revision 2: only shrubs further reduced to 81,146 triangles; building geometry not decimated. Final total 418,944 triangles.",
+    "finalTriangles": 418944,
+    "glbSha256": "7744a9b5a8db0e3d908ac2d075684d38b1ca7334f93e22ef0ef4c184a083678f"
+  },
+  "revision": 2,
+  "frontDirection": [
+    -0.68,
+    0.59,
+    -1
+  ],
+  "backDirection": [
+    0.65,
+    0.6,
+    1
+  ],
+  "frontNormal": [
+    -0.24,
+    0,
+    -0.971
+  ]
+}

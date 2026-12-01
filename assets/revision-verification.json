@@ -1,0 +1,87 @@
+{
+  "markers": [
+    {
+      "id": "01",
+      "side": "front",
+      "layer": "Landscape | Terrace stone",
+      "visible": true
+    },
+    {
+      "id": "02",
+      "side": "front",
+      "layer": "Buzz Court | Vertical Fins",
+      "visible": true
+    },
+    {
+      "id": "03",
+      "side": "front",
+      "layer": "图层 02",
+      "visible": true
+    },
+    {
+      "id": "04",
+      "side": "front",
+      "layer": "默认值",
+      "visible": true
+    },
+    {
+      "id": "05",
+      "side": "front",
+      "layer": "图层 02",
+      "visible": true
+    },
+    {
+      "id": "06",
+      "side": "back",
+      "layer": "Landscape | Terrace stone",
+      "visible": true
+    },
+    {
+      "id": "07",
+      "side": "front",
+      "layer": "Landscape | Terrace stone",
+      "visible": true
+    },
+    {
+      "id": "08",
+      "side": "back",
+      "layer": "Landscape | Terrace stone",
+      "visible": true
+    },
+    {
+      "id": "09",
+      "side": "back",
+      "layer": "默认值",
+      "visible": true
+    },
+    {
+      "id": "10",
+      "side": "back",
+      "layer": "默认值",
+      "visible": true
+    },
+    {
+      "id": "E1",
+      "side": "front",
+      "layer": "默认值",
+      "visible": true
+    },
+    {
+      "id": "E2",
+      "side": "front",
+      "layer": "图层 02",
+      "visible": true
+    },
+    {
+      "id": "E3",
+      "side": "front",
+      "layer": "Landscape | Terrace stone",
+      "visible": true
+    }
+  ],
+  "triangles": 418944,
+  "reductionPercent": 63.54745468055819,
+  "glbBytes": 2857228,
+  "unchangedOriginalImages": 17,
+  "buildingTriangleCountsUnchanged": true
+}
